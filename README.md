@@ -1,4 +1,4 @@
-# To-Do List Web App
+ # To-Do List Web App
 
 A simple to-do list built with plain HTML, CSS and JavaScript. Add tasks, edit them and delete them, and your list is still there when you reload the page.
 
